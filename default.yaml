@@ -1,0 +1,15 @@
+dataset:
+  path: data/raw/dummy_data.csv
+  batch_size: 32
+  test_split: 0.2
+
+model:
+  input_dim: 10        # Sesuaikan dengan jumlah fitur
+  hidden_dim: 64
+  lr: 0.001
+  epochs: 10
+
+experiment:
+  name: baseline_v1
+  log_dir: experiments
+  seed: 42
